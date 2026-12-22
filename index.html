@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skills BI Farma</title>
+<meta name="theme-color" content="#0b3b5e">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{--bg:#071826;--card:#0e2a40;--text:#eef6fb;--muted:#a9c3d4;--accent:#35c48d;--chip:#123a56}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+header{padding:28px 20px 12px;max-width:900px;margin:auto}
+h1{margin:0;font-size:30px}h1 span{color:var(--accent)}
+.sub{color:var(--muted);margin-top:6px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;padding:12px 20px;max-width:900px;margin:auto}
+button{background:var(--chip);color:var(--text);border:1px solid #1e4d6e;border-radius:999px;padding:8px 14px;cursor:pointer}
+button.active{background:var(--accent);color:#04231a;font-weight:700}
+main{max-width:900px;margin:auto;padding:8px 20px 40px;display:grid;gap:14px}
+.card{background:var(--card);border:1px solid #17405e;border-radius:16px;padding:18px}
+.tag{display:inline-block;background:var(--chip);color:var(--accent);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.card h2{margin:10px 0 8px;font-size:19px;line-height:1.35}
+.card p{color:var(--muted);line-height:1.55;margin:0 0 12px}
+.meta{color:var(--muted);font-size:13px}
+a{color:var(--accent);text-decoration:none;font-weight:600}
+.updated{color:var(--muted);font-size:13px;padding:0 20px;max-width:900px;margin:auto}
+</style>
+</head>
+<body>
+<header>
+<h1>Skills <span>BI Farma</span></h1>
+<p class="sub">Inteligência de mercado farma, IA e tecnologia de BI para aprender e inovar todos os dias.</p>
+</header>
+<p class="updated" id="updated"></p>
+<nav class="filters" id="filters"></nav>
+<main id="list"><p class="meta">Carregando notícias…</p></main>
+<script>
+const cats=["Todas","Farma","IA","BI & Dados"];
+let items=[],active="Todas";
+const filters=document.getElementById('filters'),list=document.getElementById('list');
+cats.forEach(c=>{const b=document.createElement('button');b.textContent=c;if(c===active)b.className='active';
+b.onclick=()=>{active=c;document.querySelectorAll('button').forEach(x=>x.classList.toggle('active',x.textContent===c));render()};filters.appendChild(b)});
+function render(){
+ const show=items.filter(i=>active==="Todas"||i.category===active);
+ list.innerHTML=show.length?show.map(i=>`<article class="card"><span class="tag">${i.category}</span>
+ <h2>${i.title}</h2><p>${i.summary||''}</p>
+ <p class="meta">${i.source||''}${i.published?' · '+i.published:''}</p>
+ <a href="${i.url}" target="_blank" rel="noopener">Ler na fonte →</a></article>`).join('')
+ :'<p class="meta">Nenhuma notícia nesta categoria hoje.</p>';
+}
+fetch('data/news.json?t='+Date.now()).then(r=>r.json()).then(d=>{
+ items=d.items||[];
+ document.getElementById('updated').textContent=d.updated_at?'Atualizado em '+d.updated_at:'';
+ render();
+}).catch(()=>{list.innerHTML='<p class="meta">Não foi possível carregar as notícias agora.</p>'});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
