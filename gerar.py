@@ -482,24 +482,6 @@ details.more[open] summary::after{content:"–"}
 .tr-row.best .fil{background:#14B87A}
 .tr-row em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .tr-row em small{display:block;font-size:10.5px}
-
-/* Repaginada revista de inovação: fundo original preservado, formas quadradas,
-   progresso de stories igual ao Instagram (segmentos iguais, sem esticar). */
-.segs{display:flex;gap:4px}
-.segs i{flex:1 1 0;min-width:0;height:3px;border-radius:0;background:rgba(238,237,233,.28)}
-.segs i::after{border-radius:0;transition:none}
-.top-in{border-radius:10px;border:1px solid rgba(238,237,233,.16)}
-.chip,.xp,.top-row .cnt,.m-h .tempo,.q-h .vl,.tr-h .vl{border-radius:6px}
-.dt{border:1px solid currentColor;border-radius:6px;padding:4px 8px;opacity:.85}
-.pager{border-radius:12px}
-.pager button{border-radius:8px}
-.steps li b,.tr-of .wk i,.bul li::before,.q-res .ouvir,.q-res .maisb,.tr-leg i.b{border-radius:6px}
-.tr-of .wk i{width:26px;height:26px;aspect-ratio:1;flex:none}
-.mission,.quiz,.tr-of,.tr-farma{border-radius:14px}
-.opt,.steps li,.tr-stats div,.tr-sumrow div,.tr-hud{border-radius:10px}
-.verif,.cont{border-radius:10px}
-.tr-chips button,.tr-subs button{border-radius:8px}
-.slide h2{letter-spacing:-.035em}
 .tr-row .up{color:#4BE3A0}.tr-row .dn{color:#FF8FA0}
 """
 
