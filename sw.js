@@ -1,6 +1,10 @@
-const CACHE='skills-bi-farma-v1';
-self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(['./','index.html','manifest.webmanifest','icon.svg'])))});
+const CACHE='skills-bi-farma-v2';
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(['manifest.webmanifest','icon.svg'])))});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
-  if(e.request.url.includes('data/news.json')){e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)));return}
+  const url=e.request.url;
+  if(url.includes('data/news.json')||url.endsWith('/')||url.includes('index.html')){
+    e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)));return;
+  }
   e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)));
 });
