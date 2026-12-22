@@ -220,6 +220,8 @@ def main():
                         '<title>Skills BI Farma</title>'
                         '<link rel="manifest" href="manifest.webmanifest">'
                         '<meta name="theme-color" content="#0B2026">')
+    if "serviceWorker" not in html:
+        html = html.replace("</body>", "<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js')}</script></body>")
     index.write_text(html, encoding="utf-8")
     print(f"Edição {ed['numero']} gerada com {len(materias)} matérias.")
 
