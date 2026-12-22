@@ -8,144 +8,39 @@
   "resumo": "Power BI: quanto custa levar relatórios para toda a empresa  · Novidades em segurança e conformidade da plataforma Databric · 10 melhores ferramentas de IA para analistas de dados (2026)",
   "materias": [
     {
-      "id": "pbi-power-bi-quanto-custa-levar-relat-rios-para-toda",
-      "ed": "pbi",
-      "capa": true,
-      "marca": "pbi",
-      "titulo": "Power BI: quanto custa levar relatórios para toda a empresa em 2027",
-      "chapeu": "Power BI & Fabric",
-      "linhaFina": "Power BI: quanto custa levar relatórios para toda a empresa em 2027",
-      "lead": "Power BI: quanto custa levar relatórios para toda a empresa em 2027. A matéria completa está na fonte, com os detalhes do anúncio e o que muda na prática para quem trabalha com Power BI & Fabric.",
-      "aplicar": {
-        "onde": "Nos seus painéis Power BI e no modelo semântico que alimenta a diretoria.",
-        "tempo": "Teste em 20 min",
-        "passos": [
-          "Leia a novidade na fonte e anote o que muda no seu modelo atual.",
-          "Teste num relatório cópia, sem mexer no publicado.",
-          "Se ganhar tempo ou clareza, leve a ideia para o próximo painel."
-        ]
-      },
-      "porque": "Para um analista de BI sênior com foco em inovação, acompanhar Power BI & Fabric de perto é o que separa quem só mantém painel de quem propõe o próximo passo. Leia a fonte, teste pequeno e leve a ideia validada para a empresa.",
-      "glossario": [],
-      "status": "Novo",
-      "fonte": "Portal ERP",
-      "dataFonte": "22/12",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTBEV2pNc3pPUzdOLVVHN1hEU2JrXzFZTEt0eTNjS1laLUowSTRiRUN2NjZKNGxSSHctNmc5dS0xdmUwcVluM3A5TWJFMHUtMkRhMDBub2JJVXZTN2Z2NnNmZ21fZHZpODNFNmdnZ2lqcl9zVUVUeU1laGRSUHB1TUNLa2ttb1g1YWtyQ0tfWW9VY2hxN2FBRjhISEd4VDMyeDZGd2JfdjI?oc=5",
-      "stats": [],
-      "ia": "",
-      "quiz": null
-    },
-    {
-      "id": "dbx-novidades-em-seguran-a-e-conformidade-da-platafo",
-      "ed": "dbx",
-      "capa": false,
-      "marca": "dbx",
-      "titulo": "Novidades em segurança e conformidade da plataforma Databricks no Data + AI Summit 2026",
-      "chapeu": "Databricks",
-      "linhaFina": "Novidades em segurança e conformidade da plataforma Databricks no Data + AI Summit 2026",
-      "lead": "Novidades em segurança e conformidade da plataforma Databricks no Data + AI Summit 2026. A matéria completa está na fonte, com os detalhes do anúncio e o que muda na prática para quem trabalha com Databricks.",
-      "aplicar": {
-        "onde": "Nos pipelines e tabelas Databricks que alimentam seus relatórios.",
-        "tempo": "Teste em 20 min",
-        "passos": [
-          "Confira se o recurso existe no workspace da empresa.",
-          "Rode um teste pequeno numa tabela de homologação.",
-          "Compare tempo e custo com o jeito atual antes de adotar."
-        ]
-      },
-      "porque": "Para um analista de BI sênior com foco em inovação, acompanhar Databricks de perto é o que separa quem só mantém painel de quem propõe o próximo passo. Leia a fonte, teste pequeno e leve a ideia validada para a empresa.",
-      "glossario": [],
-      "status": "Novo",
-      "fonte": "Databricks",
-      "dataFonte": "22/12",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUnd1N2xnMmVhUFRzNkRpcWo2MWJBa0ZMQlVQbF9hdTdvZ2wzLUZzamljU2U4RVhCaWlMcV9TWkt2MkNJUnoxQ0ZnM01DdmNMekxpMk5KWFNPZlZKRHZHS0ViSy05Vl9IUGg5MXNuNThydXZsQlJUMVpnT3hwWHZrYW84dzJZR2RJQmxkUE51WXFtSzhNSHJEWTlNQ05iVUYtWGV5RWFnS0JpeHZ5?oc=5",
-      "stats": [],
-      "ia": "",
-      "quiz": null
-    },
-    {
-      "id": "sql-10-melhores-ferramentas-de-ia-para-analistas-de-",
-      "ed": "sql",
-      "capa": false,
-      "marca": "sql",
-      "titulo": "10 melhores ferramentas de IA para analistas de dados (2026)",
-      "chapeu": "SQL",
-      "linhaFina": "10 melhores ferramentas de IA para analistas de dados (2026)",
-      "lead": "10 melhores ferramentas de IA para analistas de dados (2026). A matéria completa está na fonte, com os detalhes do anúncio e o que muda na prática para quem trabalha com SQL.",
-      "aplicar": {
-        "onde": "Nas consultas que você escreve todo dia para fechar número e validar painel.",
-        "tempo": "Teste em 20 min",
-        "passos": [
-          "Reescreva uma consulta real sua usando a técnica da matéria.",
-          "Compare o resultado linha a linha com a versão atual.",
-          "Guarde o padrão que funcionar na sua biblioteca de consultas."
-        ]
-      },
-      "porque": "Para um analista de BI sênior com foco em inovação, acompanhar SQL de perto é o que separa quem só mantém painel de quem propõe o próximo passo. Leia a fonte, teste pequeno e leve a ideia validada para a empresa.",
-      "glossario": [],
-      "status": "Novo",
-      "fonte": "Unite.AI",
-      "dataFonte": "22/12",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDbHZweXQ4OGZfR012RUhLcXhxVXZWTlBiNTJsR3Itdi1GeUFLR09yV0w1R2tWZTRUdTVPUFA5ZWs1UUc2SlZxV1p5N2k5S2RIS2wtVW41cXo1ZDQ?oc=5",
-      "stats": [],
-      "ia": "",
-      "quiz": null
-    },
-    {
-      "id": "agt-5-mudan-as-para-gerar-resultados-com-ia-e-automa",
-      "ed": "agt",
-      "capa": false,
-      "marca": "agt",
-      "titulo": "5 mudanças para gerar resultados com IA e automação em 2027",
-      "chapeu": "Agentes de IA",
-      "linhaFina": "5 mudanças para gerar resultados com IA e automação em 2027",
-      "lead": "5 mudanças para gerar resultados com IA e automação em 2027. A matéria completa está na fonte, com os detalhes do anúncio e o que muda na prática para quem trabalha com Agentes de IA.",
-      "aplicar": {
-        "onde": "Em automações de BI: conferência de números, alertas e rotinas repetitivas.",
-        "tempo": "Teste em 20 min",
-        "passos": [
-          "Escolha uma tarefa repetitiva pequena do seu dia.",
-          "Monte um teste com dados fictícios e confira a saída.",
-          "Só conecte em dado real depois de validar o retorno."
-        ]
-      },
-      "porque": "Para um analista de BI sênior com foco em inovação, acompanhar Agentes de IA de perto é o que separa quem só mantém painel de quem propõe o próximo passo. Leia a fonte, teste pequeno e leve a ideia validada para a empresa.",
-      "glossario": [],
-      "status": "Novo",
-      "fonte": "Gazeta da Semana",
-      "dataFonte": "22/12",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNclJIamdxcUtpcVJodk9oRjlVaVFmc0MxVENvSFhHTjdaNGU5OFlmYjJLaXpiTV8tU0oyQ2IwUUJxczNqd3RKSC14cldBcmpTSmNLbk54ZHoyblhhMHlNNGYxQjdNdWxQTlhyVERLOEpGMHVlY0lLdGl2Qnk3ckdwT0VGOUlONEF1TExZbkZSOFlwX3dUcmVxQlJRaUtuYjhmMkxqTVBFaw?oc=5",
-      "stats": [],
-      "ia": "",
-      "quiz": null
-    },
-    {
-      "id": "ia-anthropic-adia-lan-amento-de-modelo-de-ia-para-m",
+      "id": "s-ia-claude-opus-sonnet-5-6",
       "ed": "ia",
-      "capa": false,
-      "marca": "ia",
-      "titulo": "Anthropic adia lançamento de modelo de IA para melhorar padrão de segurança",
-      "chapeu": "Novas IAs",
-      "linhaFina": "Anthropic adia lançamento de modelo de IA para melhorar padrão de segurança",
-      "lead": "Anthropic adia lançamento de modelo de IA para melhorar padrão de segurança. A matéria completa está na fonte, com os detalhes do anúncio e o que muda na prática para quem trabalha com Novas IAs.",
-      "aplicar": {
-        "onde": "Na revisão de relatórios, leitura de documentos e apoio à análise.",
-        "tempo": "Teste em 20 min",
-        "passos": [
-          "Teste com um documento ou relatório fictício primeiro.",
-          "Confira cada número citado contra a fonte original.",
-          "Anote onde a IA acertou e onde precisou de correção."
-        ]
-      },
-      "porque": "Para um analista de BI sênior com foco em inovação, acompanhar Novas IAs de perto é o que separa quem só mantém painel de quem propõe o próximo passo. Leia a fonte, teste pequeno e leve a ideia validada para a empresa.",
-      "glossario": [],
-      "status": "Novo",
-      "fonte": "O GLOBO",
-      "dataFonte": "22/12",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYVFZekFxQkp3YjNBRmo3R0JLQi1hVW1Wand4UXJuVW5ybWVVUjRuaktqeTJqamJRV1RLbENPX2dlR29oRHJ3NWNxR2UwdU43T2diaGItM1ZrOHZfQkcxQUtQSWJVeHp6LXRUWS12N3NFSlRTX3lrMG81VkoyOGpfLW9UVXl2NTZmMF9vODlrWlVZWkJDTXUwS1A0U2tUdWpiaUFWM0hlZHBiVVoybm5udjkzRDJ6TmRyOU9wUU5MVTUwQ0ZUNzVaZlo4TkpLYjRDalY5bWIxVEw0MThXV0HSAewBQVVfeXFMTUwyY0N1dW8yOW9rTWs2RmU1NVV3XzBYZGxYbENlSWpmMUhQLVdUS2hfdWNHZWVrWE41TGRvWVJMc19Eanl5Vk03U0dJVGduNGN6UlJ3c0pSYzQtN3dnTExBQnljUEFUMXJyalo3OW1NOGFoUzYxcG5OVTc1eW9QTjZpcWhZU1M3M1c3UDJWM18yMlBkaFVQN2NERkZUM1RKc3NHTURlWG0yUjdRczhHdk9VWVpxRnF3cHU4cTRnd2R1N2FZSnNSMkRZV3RXbHRlTURWM1RNYXlDSVpuZE1NUml1eXFISmhEeGYzRHE?oc=5",
-      "stats": [],
-      "ia": "",
-      "quiz": null
+      "titulo": "IA será principal motor de competitividade para 88% das empresas até 2030",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYUFpcUp0dXl3YzRNYUgtaXFNTlZ4Q2JXZGFEU3FKNzF1T0RqUlNvYkVPbE5qaV9UNW9rY25lV05Qd2Z6b2hlZkgwV3Z4VEZnOHl0V1dCTlRma1NnMXp4V01zeTZ5Tml1dkFUU3dfdmZGMDg5U3B2QXdwdHpjZ1RMSFoxdU5McmtCNW55ZzBzd2lubzMyWWU3dEJ4V0pwZWhldzI2T2taTnM5cW1DeEg3TlF6dUdXNVB1TjBhRlgxRTBHUGNSUXYyalBpOTlmNVF6d09FdXhGQ18?oc=5",
+      "fonte": "CNN Brasil"
+    },
+    {
+      "id": "s-farma-mip-unidades-valor",
+      "ed": "farma",
+      "titulo": "O império do Mounjaro: Lilly aposta alto no mercado brasileiro",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjRGZ05WN295SHZ6S3g2WXVjSHNJNGJVZ1RmcEhiQjZuUXE3WmdRckdWWWpGcnFDMVlqS0w0N3ZDSnltZEJkZTBPXzZUanhtTzRiOHd6SFF3eG1MWEVOdU5vUFQwM3IzRExscUVzWWRMNFF3dDY0MkZ5YlVoMWVjRGFkZktILVJRb0J2ZVdRMUZuTkFvV3VLdk55RVJCek1ZUHfSAacBQVVfeXFMT1NMdVBpMDJuWkRrZEpDZEJ5a3AwUE1NaGRSd1JsMmIwX3FnQUsxUTE0UjNoM2U2NlFCa2pYUEhHODNUS0phV0ZoVEY3X19VdG53UWtWNkM0Vl9rY09fYWdXZHUwVVp0QmIyUGxHeHlQX0hSVkdvd2ZzYVhqYWRvSFVOYlh4NjFZN0ZtQmZFVS1FQ0p4RXhMTDhGODY2Tml4dGE0N1pLWEE?oc=5",
+      "fonte": "InfoMoney"
+    },
+    {
+      "id": "s-ache",
+      "ed": "ache",
+      "titulo": "Valor Inovação: Aché Laboratórios é a 1ª no setor de farmacêuticas e ciências da vida",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSUlVT0czWkl3U09SZzJQQnZMVmVjaVlQU1UycG0xWWM2WWFCeWlKdklPeTBra3JVZTUzQUpIbUpQMVdlTkU2ZTNXQW5KOWI1NV9SN01HX0Y3eERsYVQwX2RjUnV3Y1NscFp0aFJMV2RYZ0VfWjJFTkplTGktR0pNZHcweDhibWc5T0FQbnBkVUROUTRveUtDTXhRbXV3YUNudU4wa05NY25JTllYdWJhWlVndEc3dTlpRUExTUl3ZXEtd2QzVTJIRzR6ekRFM09BOE1HbTBBTlZCQdIB6AFBVV95cUxOMVZGMEcwekctRHBiaUF2Q2ZtaFpXbVVaZkd5cUZGS25UZnlNMGZBTDFzTFg3TmpuUFdqTGxUR0tRYm5tM0llQnlvUm8yTTc4YjhUTTJpVzZYSDRyRk9pdnl6MWhBY1V2Q3ZaT0hWdUk1bktDdG9QMVNEa0EzQXZ2cFQzLXpxZ1VRb0dGY2xBVXR3alhicUdyRE4zcVJuVUtScEhIQnMzRUZXMXp4TkYySy1tSUNPYnBndWt2OUJJeHdTeE84azBwMVpBSWo0M1pHaDltM19VQk1hLWo2NkNxUUNMcDhqckI2?oc=5",
+      "fonte": "Valor Econômico"
+    },
+    {
+      "id": "s-pbi-modelo-quatro-ias",
+      "ed": "pbi",
+      "titulo": "Power BI: quanto custa levar relatórios para toda a empresa em 2027",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTBEV2pNc3pPUzdOLVVHN1hEU2JrXzFZTEt0eTNjS1laLUowSTRiRUN2NjZKNGxSSHctNmc5dS0xdmUwcVluM3A5TWJFMHUtMkRhMDBub2JJVXZTN2Z2NnNmZ21fZHZpODNFNmdnZ2lqcl9zVUVUeU1laGRSUHB1TUNLa2ttb1g1YWtyQ0tfWW9VY2hxN2FBRjhISEd4VDMyeDZGd2JfdjI?oc=5",
+      "fonte": "Portal ERP"
+    },
+    {
+      "id": "s-dbx-70-modelos-2026",
+      "ed": "dbx",
+      "titulo": "Novidades em segurança e conformidade da plataforma Databricks no Data + AI Summit 2026",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUnd1N2xnMmVhUFRzNkRpcWo2MWJBa0ZMQlVQbF9hdTdvZ2wzLUZzamljU2U4RVhCaWlMcV9TWkt2MkNJUnoxQ0ZnM01DdmNMekxpMk5KWFNPZlZKRHZHS0ViSy05Vl9IUGg5MXNuNThydXZsQlJUMVpnT3hwWHZrYW84dzJZR2RJQmxkUE51WXFtSzhNSHJEWTlNQ05iVUYtWGV5RWFnS0JpeHZ5?oc=5",
+      "fonte": "Databricks"
     }
   ],
   "resumao": {
@@ -265,7 +160,13 @@
     "https://panoramafarmaceutico.com.br/riscos-de-falsificacao-em-marketplaces-sao-apontados-por-96-dos-medicos/",
     "https://panoramafarmaceutico.com.br/catarinense-preve-40-lancamentos-para-2027/",
     "https://acritica.net/noticias/anvisa-amplia-uso-de-medicamentos-para-criancas-com-lupus-e-hemofilia/",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVUM5enRNWjA0Y2NBQzlwajJobWFSY1lNb3BCek1vcUxiYl84WWU3ZnY1VDQxQThUYmJMbFpCN092eGI4SDQ4dHR2ejY2MlROUkVhU29feGhGMXhqRUFlcUZzeF94d3Zfa2Q2OVd4bkFzbjlXY0JXVjlRclFCbW5Pdmp4dVRYSUF5VHAtbDNUdzRjb1ppSEpqR2Uyb0V5aEU?oc=5"
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVUM5enRNWjA0Y2NBQzlwajJobWFSY1lNb3BCek1vcUxiYl84WWU3ZnY1VDQxQThUYmJMbFpCN092eGI4SDQ4dHR2ejY2MlROUkVhU29feGhGMXhqRUFlcUZzeF94d3Zfa2Q2OVd4bkFzbjlXY0JXVjlRclFCbW5Pdmp4dVRYSUF5VHAtbDNUdzRjb1ppSEpqR2Uyb0V5aEU?oc=5",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYUFpcUp0dXl3YzRNYUgtaXFNTlZ4Q2JXZGFEU3FKNzF1T0RqUlNvYkVPbE5qaV9UNW9rY25lV05Qd2Z6b2hlZkgwV3Z4VEZnOHl0V1dCTlRma1NnMXp4V01zeTZ5Tml1dkFUU3dfdmZGMDg5U3B2QXdwdHpjZ1RMSFoxdU5McmtCNW55ZzBzd2lubzMyWWU3dEJ4V0pwZWhldzI2T2taTnM5cW1DeEg3TlF6dUdXNVB1TjBhRlgxRTBHUGNSUXYyalBpOTlmNVF6d09FdXhGQ18?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjRGZ05WN295SHZ6S3g2WXVjSHNJNGJVZ1RmcEhiQjZuUXE3WmdRckdWWWpGcnFDMVlqS0w0N3ZDSnltZEJkZTBPXzZUanhtTzRiOHd6SFF3eG1MWEVOdU5vUFQwM3IzRExscUVzWWRMNFF3dDY0MkZ5YlVoMWVjRGFkZktILVJRb0J2ZVdRMUZuTkFvV3VLdk55RVJCek1ZUHfSAacBQVVfeXFMT1NMdVBpMDJuWkRrZEpDZEJ5a3AwUE1NaGRSd1JsMmIwX3FnQUsxUTE0UjNoM2U2NlFCa2pYUEhHODNUS0phV0ZoVEY3X19VdG53UWtWNkM0Vl9rY09fYWdXZHUwVVp0QmIyUGxHeHlQX0hSVkdvd2ZzYVhqYWRvSFVOYlh4NjFZN0ZtQmZFVS1FQ0p4RXhMTDhGODY2Tml4dGE0N1pLWEE?oc=5",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSUlVT0czWkl3U09SZzJQQnZMVmVjaVlQU1UycG0xWWM2WWFCeWlKdklPeTBra3JVZTUzQUpIbUpQMVdlTkU2ZTNXQW5KOWI1NV9SN01HX0Y3eERsYVQwX2RjUnV3Y1NscFp0aFJMV2RYZ0VfWjJFTkplTGktR0pNZHcweDhibWc5T0FQbnBkVUROUTRveUtDTXhRbXV3YUNudU4wa05NY25JTllYdWJhWlVndEc3dTlpRUExTUl3ZXEtd2QzVTJIRzR6ekRFM09BOE1HbTBBTlZCQdIB6AFBVV95cUxOMVZGMEcwekctRHBiaUF2Q2ZtaFpXbVVaZkd5cUZGS25UZnlNMGZBTDFzTFg3TmpuUFdqTGxUR0tRYm5tM0llQnlvUm8yTTc4YjhUTTJpVzZYSDRyRk9pdnl6MWhBY1V2Q3ZaT0hWdUk1bktDdG9QMVNEa0EzQXZ2cFQzLXpxZ1VRb0dGY2xBVXR3alhicUdyRE4zcVJuVUtScEhIQnMzRUZXMXp4TkYySy1tSUNPYnBndWt2OUJJeHdTeE84azBwMVpBSWo0M1pHaDltM19VQk1hLWo2NkNxUUNMcDhqckI2?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTBEV2pNc3pPUzdOLVVHN1hEU2JrXzFZTEt0eTNjS1laLUowSTRiRUN2NjZKNGxSSHctNmc5dS0xdmUwcVluM3A5TWJFMHUtMkRhMDBub2JJVXZTN2Z2NnNmZ21fZHZpODNFNmdnZ2lqcl9zVUVUeU1laGRSUHB1TUNLa2ttb1g1YWtyQ0tfWW9VY2hxN2FBRjhISEd4VDMyeDZGd2JfdjI?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUnd1N2xnMmVhUFRzNkRpcWo2MWJBa0ZMQlVQbF9hdTdvZ2wzLUZzamljU2U4RVhCaWlMcV9TWkt2MkNJUnoxQ0ZnM01DdmNMekxpMk5KWFNPZlZKRHZHS0ViSy05Vl9IUGg5MXNuNThydXZsQlJUMVpnT3hwWHZrYW84dzJZR2RJQmxkUE51WXFtSzhNSHJEWTlNQ05iVUYtWGV5RWFnS0JpeHZ5?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxObXlCTWdZTm9qVWF6Z1cycmVTSmNjZlNJV2ZCdVM1MlBUQ0pXRTdxbWRLdDl3Yk9IQW5IM2lQdE9MTU5scWhQWVlPMnAzcHlfWUFabzd1dHNadldjYTVNZU1jbGYxODV1VmJDeVdnMXlVWUQxMWpZQmhrQS0waUNVd3kxVHRDMGhPMEdHRVJZSXJJVllwaVhVWllfSzdkRzNLOXVPVV9GU2VPbDNWWVhwQm5OUlpOSWfSAbwBQVVfeXFMUDZiUHZxc3VXdVBaMWhIdlRXYVF4WE9Ta2dheWxhdFFQUzJaRldjdDhzZ2xTYUxCVGZDN0NtX2E1MUlIUDhERjdzTVhrR19XQUM4NE50a3NqQzNoRzhhWFdZZy1nUmhieHkwclNzbFBISGZwelM1WC1Idl84alNYejRsZUs0bzRwQUg4UjJmRzZCWFNaUTNQcjNHSFB6MTZiN1h1WndQczktc0tqYjE1THVCUHBZU29pdnVGb2g?oc=5"
   ],
   "dica": {
     "titulo": "`count_if`: conte o que interessa sem escrever CASE",
