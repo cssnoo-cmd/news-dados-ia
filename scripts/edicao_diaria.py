@@ -198,6 +198,10 @@ def main():
     original = INDEX.read_text(encoding="utf-8")
     if "revista digital de bolso" not in original:
         raise SystemExit("ABORTADO: index.html não é o design original. Nada foi alterado.")
+    if 'id="fontes-originais"' not in original or "Figtree" not in original or "Unbounded" not in original:
+        raise SystemExit("ABORTADO: fontes originais embutidas ausentes. Nada foi alterado.")
+    if 'media="print"' in original:
+        raise SystemExit("ABORTADO: link de fontes voltou ao truque media=print. Nada foi alterado.")
 
     idx = [i for i in range(len(original)) if original.startswith('<section class="pg', i)]
     if len(idx) < 13:
@@ -292,7 +296,7 @@ def main():
         scripts = [hashlib.sha256(x.encode()).hexdigest()
                    for x in re.findall(r'<script(?![^>]*application/json)[^>]*>(.*?)</script>', s, re.S)]
         estilos = [hashlib.sha256(x.encode()).hexdigest()
-                   for x in re.findall(r'<style(?![^>]*ajustes-s24)[^>]*>(.*?)</style>', s, re.S)]
+                   for x in re.findall(r'<style(?![^>]*(?:ajustes-s24|fontes-originais))[^>]*>(.*?)</style>', s, re.S)]
         return slides, scripts, estilos
 
     if impressao(original) != impressao(html_novo):
