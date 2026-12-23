@@ -1,9 +1,9 @@
 {
- "numero": "037",
+ "numero": "038",
  "teste": false,
- "data": "22/12",
- "dataExtenso": "Terça-feira, 22 de dezembro de 2026",
- "periodo": "21 e 22/12/2026",
+ "data": "23/12",
+ "dataExtenso": "Quarta-feira, 23 de dezembro de 2026",
+ "periodo": "22 e 23/12/2026",
  "leitura": "9 min",
  "resumo": "O Claude 5.6 chega pelo mesmo preço, o MIP vende muita caixa e pouco real, e o Databricks já soma 70 modelos de IA em 2026.",
  "materias": [
@@ -12,10 +12,10 @@
    "ed": "ia",
    "capa": true,
    "marca": "anthropic",
-   "titulo": "OpenAI dará acesso antecipado a novos modelos de IA a empresas",
+   "titulo": "O diagnóstico do CEO da Microsoft sobre o “imposto permanente” da IA às empresas",
    "chapeu": "Claude 5.6 pelo mesmo preço",
-   "linhaFina": "OpenAI dará acesso antecipado a novos modelos de IA a empresas.",
-   "lead": "OpenAI dará acesso antecipado a novos modelos de IA a empresas. A matéria completa está na fonte (InvestNews), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
+   "linhaFina": "O diagnóstico do CEO da Microsoft sobre o “imposto permanente” da IA às empresas.",
+   "lead": "O diagnóstico do CEO da Microsoft sobre o “imposto permanente” da IA às empresas. A matéria completa está na fonte (NeoFeed), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
    "aplicar": {
     "onde": "Na validação de números de migração e na revisão de relatórios antes de irem para a diretoria.",
     "tempo": "Teste em 20 min",
@@ -37,9 +37,9 @@
     }
    ],
    "status": "GA",
-   "fonte": "InvestNews",
-   "dataFonte": "22/12",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUjBiZlVpRjh5MnV6Tmg3em1GZVNTSVlxMWh6c3lSS2pjYzk2T3VGZFRKR3NOR2dNM1RpcXFxZWh4Nzd1Nk04U0NjYlMwcFMyNUNvcDRxRWVBaFZ2N2NEU21UZ1Q4U0p6cjdRUUlhbkFxeTduU1F0U0tIWTE4bUxlMnBucEZqUWcxOUpQdzNsclRCTTAwOGNWTkptS29TS0nSAaQBQVVfeXFMT1F5elJ1TVRwX1MyU0ZMdVdBeWNpcE5PQ1hDTjRKRVlHazk5QlFYdlJOVmdMbmJ3eTFyaTVYcVZhNXFHMHFTRFFlTXlaVGF5a3prQ1ZPVFRWRktNdEpYc3ZlVlZTQlpjbHprZU81NjRtbTF6ZFhqNUF4SkJpTHR5QlJGNml3dmV5d2pCWk0zbVd5dnd1VmFfUkdfQ01wMVpKbjFWY3M?oc=5",
+   "fonte": "NeoFeed",
+   "dataFonte": "23/12",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkVSY3BYbnpxVERnWWJveXIyRTNtSEdYM3JyZVRoTDNiWF9GdFFPcTZjUXRteUxNc1ZXTDdMNjhqUkdxZm5iR3VicnpvLXRLb0tuT29sN0pDTC12VGZobFJzMG0wZ1lMd0JlbWJacE5zdnFNak5sVkdfMkQ4S1pkUHdSUzBXcWN2OS02aXBobGRWUG9TcERfMDI4dFlVOHFoMTJyRjhxWlBMN2JqQ1dhYw?oc=5",
    "stats": [
     {
      "v": "94%",
@@ -70,10 +70,10 @@
   {
    "id": "farma-mip-unidades-valor",
    "ed": "farma",
-   "titulo": "Varejo chinês inspira transformação digital das farmácias brasileiras",
+   "titulo": "A próxima JBS: do açougue à farmácia, a gigante de US$ 86,2 bilhões mira novos mercados",
    "chapeu": "MIP: muita caixa, pouco R$",
-   "linhaFina": "Varejo chinês inspira transformação digital das farmácias brasileiras.",
-   "lead": "Varejo chinês inspira transformação digital das farmácias brasileiras. A matéria completa está na fonte (Panorama Farmacêutico), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
+   "linhaFina": "A próxima JBS: do açougue à farmácia, a gigante de US$ 86,2 bilhões mira novos mercados.",
+   "lead": "A próxima JBS: do açougue à farmácia, a gigante de US$ 86,2 bilhões mira novos mercados. A matéria completa está na fonte (Exame), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
    "aplicar": {
     "onde": "No share de MIP e no painel de Consumer Health, separando valor, unidade e o efeito das canetas.",
     "tempo": "Teste em 25 min",
@@ -99,9 +99,9 @@
     }
    ],
    "status": "Anúncio",
-   "fonte": "Panorama Farmacêutico",
-   "dataFonte": "22/12",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVW1ZSFlTQmQxeGhiZTZLaUxQWGxvM1N4VUVVZ00wTmxsY3VVa25zWFNkWWxkWGlVNC03UXVGbFA3eEg2MFB2ZFBrWXY4WXQ0NkpNVU5vQmxxV2xZeFBIZ3pPeW5aNjJWNHBNd0lpUzhWMmZBN1JwOXlTZzBRUkpwc3pselcyS1dTSExrQ1loMEh1NEtPcEJSbGlQdUd6aGVFY2x2ekNOX1VZQQ?oc=5",
+   "fonte": "Exame",
+   "dataFonte": "23/12",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1NiMjRfNWtLa3FHU1JDUkpYc3paUjBDaEtIOXlEODZCOU5JR1pRamt3MDF6enplTjZvWExyV2pJTXZUamZKNjNYdzlrdDZTaVI4ZU9tZVNMU1c5OVN3SUdBRVFaMUlRNlhDckswQzdYdFliYl8ycS12R1AtUXJIN0FFSFh3dEZMd09IYXVZa3E3YnBsYVpUSTUxR25hRHVibnY0dzV5bUl0ZkxqWlFhag?oc=5",
    "stats": [
     {
      "v": "17,9%",
@@ -126,10 +126,10 @@
   {
    "id": "dbx-70-modelos-2026",
    "ed": "dbx",
-   "titulo": "ArcelorMittal reduz em até 98% custos com Databricks e avança na adoção de agentes de IA",
+   "titulo": "Múltiplas IAs no Databricks: os modelos de 2026 e como escolher",
    "chapeu": "70 modelos novos no Databricks",
-   "linhaFina": "ArcelorMittal reduz em até 98% custos com Databricks e avança na adoção de agentes de IA.",
-   "lead": "ArcelorMittal reduz em até 98% custos com Databricks e avança na adoção de agentes de IA. A matéria completa está na fonte (IT Forum), com os detalhes do anúncio e o que muda na prática. Vale olhar o impacto nas suas consultas, pipelines e apps de dados no Databricks.",
+   "linhaFina": "Múltiplas IAs no Databricks: os modelos de 2026 e como escolher.",
+   "lead": "Múltiplas IAs no Databricks: os modelos de 2026 e como escolher. A matéria completa está na fonte (Databricks), com os detalhes do anúncio e o que muda na prática. Vale olhar o impacto nas suas consultas, pipelines e apps de dados no Databricks.",
    "aplicar": {
     "onde": "Nas consultas com `ai_query` e nos apps que classificam ou resumem texto com IA.",
     "tempo": "Teste em 30 min",
@@ -155,9 +155,9 @@
     }
    ],
    "status": "Anúncio",
-   "fonte": "IT Forum",
-   "dataFonte": "22/12",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOZS1DSVJLUV9zMi1nb0xqYnZoZjl2dlBsVGRvZi1kMGZrQndxSEVyWGU3dVpUeEo5UXhKVFJKZkhOM29VUVhvRWJ2alVhVFJ2VHlkamhqVFBoNG9CS2x2b2dSM19rMnpXNmVQNFBn0gFzQVVfeXFMT3lyMWFfZjBiNU9rQS1JQlZUQjFVOXNxV1pFWTlIUVhxc0RsaWZQYnRJUlZIY1ZIbFZJYjluaWZ2ak5pV0ROT2FkcGtpRWF3R0pJWG5NOFB6UmFrcUtCbE9hR3JuRGYwNVBYMEVBNjJ5bDFmOA?oc=5",
+   "fonte": "Databricks",
+   "dataFonte": "23/12",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMHZlYjlHMDMtc1R3SkdrM1d2b0ZqbUpNWEZqbFRrVWc0TExyVkVNaTAtSlpfZk42ZmJvSzBqczdkV1VTMGZxcndGUXlvbF9YcjdBcFpyZ0JhSU9odWhzZ2hvOUNqZWxDMDdNY3BDVGw5TUhOY3ZaVTZCWVdKTzdkVUxWNXU3a0JH?oc=5",
    "stats": [
     {
      "v": "70",
