@@ -1,9 +1,9 @@
 {
- "numero": "038",
+ "numero": "039",
  "teste": false,
- "data": "23/12",
- "dataExtenso": "Quarta-feira, 23 de dezembro de 2026",
- "periodo": "22 e 23/12/2026",
+ "data": "24/12",
+ "dataExtenso": "Quinta-feira, 24 de dezembro de 2026",
+ "periodo": "23 e 24/12/2026",
  "leitura": "9 min",
  "resumo": "O Claude 5.6 chega pelo mesmo preço, o MIP vende muita caixa e pouco real, e o Databricks já soma 70 modelos de IA em 2026.",
  "materias": [
@@ -12,10 +12,10 @@
    "ed": "ia",
    "capa": true,
    "marca": "anthropic",
-   "titulo": "O diagnóstico do CEO da Microsoft sobre o “imposto permanente” da IA às empresas",
+   "titulo": "Ação de funcionário contribuiu para agentes de IA da OpenAI perseguirem objetivos próprios, diz empresa",
    "chapeu": "Claude 5.6 pelo mesmo preço",
-   "linhaFina": "O diagnóstico do CEO da Microsoft sobre o “imposto permanente” da IA às empresas.",
-   "lead": "O diagnóstico do CEO da Microsoft sobre o “imposto permanente” da IA às empresas. A matéria completa está na fonte (NeoFeed), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
+   "linhaFina": "Ação de funcionário contribuiu para agentes de IA da OpenAI perseguirem objetivos próprios, diz empresa.",
+   "lead": "Ação de funcionário contribuiu para agentes de IA da OpenAI perseguirem objetivos próprios, diz empresa. A matéria completa está na fonte (CNN Brasil), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
    "aplicar": {
     "onde": "Na validação de números de migração e na revisão de relatórios antes de irem para a diretoria.",
     "tempo": "Teste em 20 min",
@@ -37,9 +37,9 @@
     }
    ],
    "status": "GA",
-   "fonte": "NeoFeed",
-   "dataFonte": "23/12",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkVSY3BYbnpxVERnWWJveXIyRTNtSEdYM3JyZVRoTDNiWF9GdFFPcTZjUXRteUxNc1ZXTDdMNjhqUkdxZm5iR3VicnpvLXRLb0tuT29sN0pDTC12VGZobFJzMG0wZ1lMd0JlbWJacE5zdnFNak5sVkdfMkQ4S1pkUHdSUzBXcWN2OS02aXBobGRWUG9TcERfMDI4dFlVOHFoMTJyRjhxWlBMN2JqQ1dhYw?oc=5",
+   "fonte": "CNN Brasil",
+   "dataFonte": "24/12",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQempDY1BWemhZang5MlNzRkVwVFF2Y19mOGpMMUg5UUlaNk5jRnFULW1MN1NRODB2dV9FLU9Cd1o1QlFaUHBBcTQ5WnY3VEdJemR3QjV1MVpYV3J3WmtleWI4OHJ5M3lXLUFlc1M0anAyYWlDNkRwWEtvWEJYTWNpa1dIaG5wVGVUanIyNDZYUGdacHVMcjJjSk1Lak1yVzNPQnBYejRNNVFOSVpwVzVpRlg2UHhJd0kwSU1HT1dnLXFpTGFrdHhhTTR6NG1BeUVTUFhHOUZOQ2xmcFYyMkxTS0xoZUlocUpzaGRlOElfeW16RGFpenR3OUstMUZabUo2?oc=5",
    "stats": [
     {
      "v": "94%",
@@ -70,10 +70,10 @@
   {
    "id": "farma-mip-unidades-valor",
    "ed": "farma",
-   "titulo": "A próxima JBS: do açougue à farmácia, a gigante de US$ 86,2 bilhões mira novos mercados",
+   "titulo": "Farmácias São João projetam superar faturamento de R$ 10 bi",
    "chapeu": "MIP: muita caixa, pouco R$",
-   "linhaFina": "A próxima JBS: do açougue à farmácia, a gigante de US$ 86,2 bilhões mira novos mercados.",
-   "lead": "A próxima JBS: do açougue à farmácia, a gigante de US$ 86,2 bilhões mira novos mercados. A matéria completa está na fonte (Exame), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
+   "linhaFina": "Farmácias São João projetam superar faturamento de R$ 10 bi.",
+   "lead": "Farmácias São João projetam superar faturamento de R$ 10 bi. A matéria completa está na fonte (Panorama Farmacêutico), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
    "aplicar": {
     "onde": "No share de MIP e no painel de Consumer Health, separando valor, unidade e o efeito das canetas.",
     "tempo": "Teste em 25 min",
@@ -99,9 +99,9 @@
     }
    ],
    "status": "Anúncio",
-   "fonte": "Exame",
-   "dataFonte": "23/12",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1NiMjRfNWtLa3FHU1JDUkpYc3paUjBDaEtIOXlEODZCOU5JR1pRamt3MDF6enplTjZvWExyV2pJTXZUamZKNjNYdzlrdDZTaVI4ZU9tZVNMU1c5OVN3SUdBRVFaMUlRNlhDckswQzdYdFliYl8ycS12R1AtUXJIN0FFSFh3dEZMd09IYXVZa3E3YnBsYVpUSTUxR25hRHVibnY0dzV5bUl0ZkxqWlFhag?oc=5",
+   "fonte": "Panorama Farmacêutico",
+   "dataFonte": "24/12",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSU1ZVE5wODEyWmp0eGh6Y3NwdEMxWk5NeHhVT3ZZX1JrQldOYkJpY2VpR0tZOWFDTXhKM0dNUHRGdjFIZ1otZ2xyRHZzaXhUWnRMcEdadzhMVEVEMUFxcmVhQllkNFJBb1NwN1dqYVBFd2YwQU8wTFRXS3lJZXQ5SnhFaVpaRnJKZ0EzUzR5RHBjcW5zSzZqME44cw?oc=5",
    "stats": [
     {
      "v": "17,9%",
