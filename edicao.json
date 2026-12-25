@@ -1,9 +1,9 @@
 {
- "numero": "039",
+ "numero": "040",
  "teste": false,
- "data": "24/12",
- "dataExtenso": "Quinta-feira, 24 de dezembro de 2026",
- "periodo": "23 e 24/12/2026",
+ "data": "25/12",
+ "dataExtenso": "Sexta-feira, 25 de dezembro de 2026",
+ "periodo": "24 e 25/12/2026",
  "leitura": "9 min",
  "resumo": "O Claude 5.6 chega pelo mesmo preço, o MIP vende muita caixa e pouco real, e o Databricks já soma 70 modelos de IA em 2026.",
  "materias": [
@@ -12,10 +12,10 @@
    "ed": "ia",
    "capa": true,
    "marca": "anthropic",
-   "titulo": "Ação de funcionário contribuiu para agentes de IA da OpenAI perseguirem objetivos próprios, diz empresa",
+   "titulo": "IA identifica clarão de teste nuclear em foto da Apollo 8",
    "chapeu": "Claude 5.6 pelo mesmo preço",
-   "linhaFina": "Ação de funcionário contribuiu para agentes de IA da OpenAI perseguirem objetivos próprios, diz empresa.",
-   "lead": "Ação de funcionário contribuiu para agentes de IA da OpenAI perseguirem objetivos próprios, diz empresa. A matéria completa está na fonte (CNN Brasil), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
+   "linhaFina": "IA identifica clarão de teste nuclear em foto da Apollo 8.",
+   "lead": "IA identifica clarão de teste nuclear em foto da Apollo 8. A matéria completa está na fonte (Poder360), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
    "aplicar": {
     "onde": "Na validação de números de migração e na revisão de relatórios antes de irem para a diretoria.",
     "tempo": "Teste em 20 min",
@@ -37,9 +37,9 @@
     }
    ],
    "status": "GA",
-   "fonte": "CNN Brasil",
-   "dataFonte": "24/12",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQempDY1BWemhZang5MlNzRkVwVFF2Y19mOGpMMUg5UUlaNk5jRnFULW1MN1NRODB2dV9FLU9Cd1o1QlFaUHBBcTQ5WnY3VEdJemR3QjV1MVpYV3J3WmtleWI4OHJ5M3lXLUFlc1M0anAyYWlDNkRwWEtvWEJYTWNpa1dIaG5wVGVUanIyNDZYUGdacHVMcjJjSk1Lak1yVzNPQnBYejRNNVFOSVpwVzVpRlg2UHhJd0kwSU1HT1dnLXFpTGFrdHhhTTR6NG1BeUVTUFhHOUZOQ2xmcFYyMkxTS0xoZUlocUpzaGRlOElfeW16RGFpenR3OUstMUZabUo2?oc=5",
+   "fonte": "Poder360",
+   "dataFonte": "25/12",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMWhfVG9ZTm9hZ2YxWmU0YkNJWGUxeG1PYUNOS2wwQ3JoUHNrNjFibzVncHRfUEVRaG1ZSnA4T18zeUlYRGdaZ1FBMmQ2WDBCQm9SN2FvdUozSXJWeFBYUDh0dHFlRnc1LTlobFIxZWNpa2lzbVp6Vkc1enR6dHo0OGo5OU0wNDJWN1VaZ1VqS19YMVRoQVFoU0VDbkVEZw?oc=5",
    "stats": [
     {
      "v": "94%",
@@ -70,10 +70,10 @@
   {
    "id": "farma-mip-unidades-valor",
    "ed": "farma",
-   "titulo": "Farmácias São João projetam superar faturamento de R$ 10 bi",
+   "titulo": "BOMBA NA ANVISA! DOCUMENTO DESCOBERTO PÕE AGÊNCIA A FAVOR DA LILLY CONTRA A TIRZEPATIDA MANIPULADA",
    "chapeu": "MIP: muita caixa, pouco R$",
-   "linhaFina": "Farmácias São João projetam superar faturamento de R$ 10 bi.",
-   "lead": "Farmácias São João projetam superar faturamento de R$ 10 bi. A matéria completa está na fonte (Panorama Farmacêutico), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
+   "linhaFina": "BOMBA NA ANVISA! DOCUMENTO DESCOBERTO PÕE AGÊNCIA A FAVOR DA LILLY CONTRA A TIRZEPATIDA MANIPULADA.",
+   "lead": "BOMBA NA ANVISA! DOCUMENTO DESCOBERTO PÕE AGÊNCIA A FAVOR DA LILLY CONTRA A TIRZEPATIDA MANIPULADA. A matéria completa está na fonte (ictq.com.br), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
    "aplicar": {
     "onde": "No share de MIP e no painel de Consumer Health, separando valor, unidade e o efeito das canetas.",
     "tempo": "Teste em 25 min",
@@ -99,9 +99,9 @@
     }
    ],
    "status": "Anúncio",
-   "fonte": "Panorama Farmacêutico",
-   "dataFonte": "24/12",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSU1ZVE5wODEyWmp0eGh6Y3NwdEMxWk5NeHhVT3ZZX1JrQldOYkJpY2VpR0tZOWFDTXhKM0dNUHRGdjFIZ1otZ2xyRHZzaXhUWnRMcEdadzhMVEVEMUFxcmVhQllkNFJBb1NwN1dqYVBFd2YwQU8wTFRXS3lJZXQ5SnhFaVpaRnJKZ0EzUzR5RHBjcW5zSzZqME44cw?oc=5",
+   "fonte": "ictq.com.br",
+   "dataFonte": "25/12",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX2RXRzllSWl5bFA4SndLakdYS3lKNGlMaGoxZlRRQ0NDVHFXR0x6Znd6YUxSb0dWcUczSzZVNzlWYldVaTR2aGdxbmNjWFQ2OFREQlVTRDE5Z2RRb1dNWnIyYkFIU2laUFp5TnYzVVRvOTNidkFfT2RyOW9wc1k4Tw?oc=5",
    "stats": [
     {
      "v": "17,9%",
@@ -126,10 +126,10 @@
   {
    "id": "dbx-70-modelos-2026",
    "ed": "dbx",
-   "titulo": "Múltiplas IAs no Databricks: os modelos de 2026 e como escolher",
+   "titulo": "Omnigent: como a Databricks escala agentes de IA no código",
    "chapeu": "70 modelos novos no Databricks",
-   "linhaFina": "Múltiplas IAs no Databricks: os modelos de 2026 e como escolher.",
-   "lead": "Múltiplas IAs no Databricks: os modelos de 2026 e como escolher. A matéria completa está na fonte (Databricks), com os detalhes do anúncio e o que muda na prática. Vale olhar o impacto nas suas consultas, pipelines e apps de dados no Databricks.",
+   "linhaFina": "Omnigent: como a Databricks escala agentes de IA no código.",
+   "lead": "Omnigent: como a Databricks escala agentes de IA no código. A matéria completa está na fonte (iMasters), com os detalhes do anúncio e o que muda na prática. Vale olhar o impacto nas suas consultas, pipelines e apps de dados no Databricks.",
    "aplicar": {
     "onde": "Nas consultas com `ai_query` e nos apps que classificam ou resumem texto com IA.",
     "tempo": "Teste em 30 min",
@@ -155,9 +155,9 @@
     }
    ],
    "status": "Anúncio",
-   "fonte": "Databricks",
-   "dataFonte": "23/12",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMHZlYjlHMDMtc1R3SkdrM1d2b0ZqbUpNWEZqbFRrVWc0TExyVkVNaTAtSlpfZk42ZmJvSzBqczdkV1VTMGZxcndGUXlvbF9YcjdBcFpyZ0JhSU9odWhzZ2hvOUNqZWxDMDdNY3BDVGw5TUhOY3ZaVTZCWVdKTzdkVUxWNXU3a0JH?oc=5",
+   "fonte": "iMasters",
+   "dataFonte": "25/12",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0hYUHFhTUdXNWwzMWVNUVNVV2JiXzRiTHR6TDJBY0M1MVNPZUdxT2NWT3VTaklWRGVVdVhhdGpyZ0I5em10b0RQa25TY2g5ZVV6X0NiNTNmczFsdkRvSE5xWHFSWVdwTnVPUUQ0ZHo1Zm5sempyM0plX0w3QmFkMDV3OERZUjdtX1o3T0gwY2ZqZEtHZzJRUm5WcmotdHN5aVdORWgtSDdBYnNhUFlSMWlR?oc=5",
    "stats": [
     {
      "v": "70",
