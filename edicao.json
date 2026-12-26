@@ -1,9 +1,9 @@
 {
- "numero": "040",
+ "numero": "041",
  "teste": false,
- "data": "25/12",
- "dataExtenso": "Sexta-feira, 25 de dezembro de 2026",
- "periodo": "24 e 25/12/2026",
+ "data": "26/12",
+ "dataExtenso": "Sábado, 26 de dezembro de 2026",
+ "periodo": "25 e 26/12/2026",
  "leitura": "9 min",
  "resumo": "O Claude 5.6 chega pelo mesmo preço, o MIP vende muita caixa e pouco real, e o Databricks já soma 70 modelos de IA em 2026.",
  "materias": [
@@ -12,10 +12,10 @@
    "ed": "ia",
    "capa": true,
    "marca": "anthropic",
-   "titulo": "IA identifica clarão de teste nuclear em foto da Apollo 8",
+   "titulo": "Congresso propõe IA que fala português, mas não conhece o país",
    "chapeu": "Claude 5.6 pelo mesmo preço",
-   "linhaFina": "IA identifica clarão de teste nuclear em foto da Apollo 8.",
-   "lead": "IA identifica clarão de teste nuclear em foto da Apollo 8. A matéria completa está na fonte (Poder360), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
+   "linhaFina": "Congresso propõe IA que fala português, mas não conhece o país.",
+   "lead": "Congresso propõe IA que fala português, mas não conhece o país. A matéria completa está na fonte (Consultor Jurídico), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
    "aplicar": {
     "onde": "Na validação de números de migração e na revisão de relatórios antes de irem para a diretoria.",
     "tempo": "Teste em 20 min",
@@ -37,9 +37,9 @@
     }
    ],
    "status": "GA",
-   "fonte": "Poder360",
-   "dataFonte": "25/12",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMWhfVG9ZTm9hZ2YxWmU0YkNJWGUxeG1PYUNOS2wwQ3JoUHNrNjFibzVncHRfUEVRaG1ZSnA4T18zeUlYRGdaZ1FBMmQ2WDBCQm9SN2FvdUozSXJWeFBYUDh0dHFlRnc1LTlobFIxZWNpa2lzbVp6Vkc1enR6dHo0OGo5OU0wNDJWN1VaZ1VqS19YMVRoQVFoU0VDbkVEZw?oc=5",
+   "fonte": "Consultor Jurídico",
+   "dataFonte": "26/12",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjBhT3o1dmpkZmsyS2QwU2FrLTBMeFI2ZjgwVThDMTlSZ1kyeTZ2eDdoMWhrYTFiYzd0WjZCSkJ5a0ZoR0dPdGlIQks3aGYzbUgxRUZLUTYyUGdkQjNHSnA4Tzd3UVNUUEhYS0tlZXBLcmxjVzBQMnJYYnRUR2ctYkZOWXYySHhBcmQ1TmtsNGkwZw?oc=5",
    "stats": [
     {
      "v": "94%",
@@ -70,10 +70,10 @@
   {
    "id": "farma-mip-unidades-valor",
    "ed": "farma",
-   "titulo": "BOMBA NA ANVISA! DOCUMENTO DESCOBERTO PÕE AGÊNCIA A FAVOR DA LILLY CONTRA A TIRZEPATIDA MANIPULADA",
+   "titulo": "Farmácias São João projetam superar faturamento de R$ 10 bi",
    "chapeu": "MIP: muita caixa, pouco R$",
-   "linhaFina": "BOMBA NA ANVISA! DOCUMENTO DESCOBERTO PÕE AGÊNCIA A FAVOR DA LILLY CONTRA A TIRZEPATIDA MANIPULADA.",
-   "lead": "BOMBA NA ANVISA! DOCUMENTO DESCOBERTO PÕE AGÊNCIA A FAVOR DA LILLY CONTRA A TIRZEPATIDA MANIPULADA. A matéria completa está na fonte (ictq.com.br), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
+   "linhaFina": "Farmácias São João projetam superar faturamento de R$ 10 bi.",
+   "lead": "Farmácias São João projetam superar faturamento de R$ 10 bi. A matéria completa está na fonte (Panorama Farmacêutico), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
    "aplicar": {
     "onde": "No share de MIP e no painel de Consumer Health, separando valor, unidade e o efeito das canetas.",
     "tempo": "Teste em 25 min",
@@ -99,9 +99,9 @@
     }
    ],
    "status": "Anúncio",
-   "fonte": "ictq.com.br",
-   "dataFonte": "25/12",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX2RXRzllSWl5bFA4SndLakdYS3lKNGlMaGoxZlRRQ0NDVHFXR0x6Znd6YUxSb0dWcUczSzZVNzlWYldVaTR2aGdxbmNjWFQ2OFREQlVTRDE5Z2RRb1dNWnIyYkFIU2laUFp5TnYzVVRvOTNidkFfT2RyOW9wc1k4Tw?oc=5",
+   "fonte": "Panorama Farmacêutico",
+   "dataFonte": "26/12",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSU1ZVE5wODEyWmp0eGh6Y3NwdEMxWk5NeHhVT3ZZX1JrQldOYkJpY2VpR0tZOWFDTXhKM0dNUHRGdjFIZ1otZ2xyRHZzaXhUWnRMcEdadzhMVEVEMUFxcmVhQllkNFJBb1NwN1dqYVBFd2YwQU8wTFRXS3lJZXQ5SnhFaVpaRnJKZ0EzUzR5RHBjcW5zSzZqME44cw?oc=5",
    "stats": [
     {
      "v": "17,9%",
@@ -126,10 +126,10 @@
   {
    "id": "dbx-70-modelos-2026",
    "ed": "dbx",
-   "titulo": "Omnigent: como a Databricks escala agentes de IA no código",
+   "titulo": "Hospital Regional do Litoral Norte será o primeiro a receber projeto premiado em hackathon da Databricks",
    "chapeu": "70 modelos novos no Databricks",
-   "linhaFina": "Omnigent: como a Databricks escala agentes de IA no código.",
-   "lead": "Omnigent: como a Databricks escala agentes de IA no código. A matéria completa está na fonte (iMasters), com os detalhes do anúncio e o que muda na prática. Vale olhar o impacto nas suas consultas, pipelines e apps de dados no Databricks.",
+   "linhaFina": "Hospital Regional do Litoral Norte será o primeiro a receber projeto premiado em hackathon da Databricks.",
+   "lead": "Hospital Regional do Litoral Norte será o primeiro a receber projeto premiado em hackathon da Databricks. A matéria completa está na fonte (Tamoios News), com os detalhes do anúncio e o que muda na prática. Vale olhar o impacto nas suas consultas, pipelines e apps de dados no Databricks.",
    "aplicar": {
     "onde": "Nas consultas com `ai_query` e nos apps que classificam ou resumem texto com IA.",
     "tempo": "Teste em 30 min",
@@ -155,9 +155,9 @@
     }
    ],
    "status": "Anúncio",
-   "fonte": "iMasters",
-   "dataFonte": "25/12",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0hYUHFhTUdXNWwzMWVNUVNVV2JiXzRiTHR6TDJBY0M1MVNPZUdxT2NWT3VTaklWRGVVdVhhdGpyZ0I5em10b0RQa25TY2g5ZVV6X0NiNTNmczFsdkRvSE5xWHFSWVdwTnVPUUQ0ZHo1Zm5sempyM0plX0w3QmFkMDV3OERZUjdtX1o3T0gwY2ZqZEtHZzJRUm5WcmotdHN5aVdORWgtSDdBYnNhUFlSMWlR?oc=5",
+   "fonte": "Tamoios News",
+   "dataFonte": "26/12",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzJoWTJLU2UybDJpUFY5a1VyTDhnWmRZb1JpRkh6bHhQNHctRjRibm1tajZsMVlvckFSY2l4YzZXenB5LUM3NTl5OTM2akF1SGhsODVEU0ZLMFBaUzBJSXluQ3Z0ZDZwNnkxcHR4OGY2RkdOUGhiUXl0cFFIaUJKSXJNSHhDN1NIUXFfRTdZVW5pcTVwMkh5ZDJwdS1VT2VhZjVUVFRWeWVYc3JiX0hoRGJIcGZ4V1JrQzRjSV8tTzMzYVlwZEh2aU1FX2M?oc=5",
    "stats": [
     {
      "v": "70",
@@ -182,10 +182,10 @@
   {
    "id": "pbi-modelo-quatro-ias",
    "ed": "pbi",
-   "titulo": "Um só modelo do Power BI agora responde a quatro IAs da Microsoft",
+   "titulo": "Power BI, guia completo dos ficheiros CSV ao relatório partilhado",
    "chapeu": "Um modelo, quatro IAs",
-   "linhaFina": "Copilot, agente de dados e servidor MCP leem o mesmo modelo semântico.",
-   "lead": "A Microsoft mostrou como um único modelo semântico do Power BI alimenta quatro assistentes: o Microsoft 365 Copilot, o agente de dados do Fabric, o Copilot no Power BI e o servidor MCP do Fabric IQ. Todos usam as mesmas medidas, relações e regras de segurança. A recomendação é preparar o modelo antes: nomes claros, descrições, campos ocultos e respostas verificadas.",
+   "linhaFina": "Power BI, guia completo dos ficheiros CSV ao relatório partilhado.",
+   "lead": "Power BI, guia completo dos ficheiros CSV ao relatório partilhado. A matéria completa está na fonte (Pasquale Pillitteri), com os detalhes do anúncio e o que muda na prática. Vale testar no seu modelo semântico de sell out e share antes de virar pedido da diretoria.",
    "aplicar": {
     "onde": "Nos modelos semânticos de sell out e share que o time e a diretoria consultam.",
     "tempo": "Teste em 30 min",
@@ -211,9 +211,9 @@
     }
    ],
    "status": "Anúncio",
-   "fonte": "Fabric Updates Blog",
-   "dataFonte": "15/12",
-   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/one-semantic-model-four-ways-to-ask-bringing-governed-power-bi-data-to-ai/5425752",
+   "fonte": "Pasquale Pillitteri",
+   "dataFonte": "26/12",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTZUSk9YWkNOQkRvVHhxVVVvVWxrMk9FS3g5M3J2bFozbC1jQ1lWSjZGSXJ2aVdjQ1RpWmxoWFNKcnZ1U0cwQzEzN1JiWFQ3NWtNTElNRjd1a0dFXzVfQVFaeG44aTFZeVAwSUNNbktlbzV6bGs1U0h1YkpabVNJRmxfem02djcyZ0REMmczUFdFeDdFV3c?oc=5",
    "quiz": {
     "pergunta": "Uma medida se chama `Vl_SO_Liq_Aj` e não tem descrição. Por que isso piora a resposta do Copilot?",
     "certa": "A IA não tem como saber o que a medida representa",
