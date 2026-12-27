@@ -1,9 +1,9 @@
 {
- "numero": "041",
+ "numero": "042",
  "teste": false,
- "data": "26/12",
- "dataExtenso": "Sábado, 26 de dezembro de 2026",
- "periodo": "25 e 26/12/2026",
+ "data": "27/12",
+ "dataExtenso": "Domingo, 27 de dezembro de 2026",
+ "periodo": "26 e 27/12/2026",
  "leitura": "9 min",
  "resumo": "O Claude 5.6 chega pelo mesmo preço, o MIP vende muita caixa e pouco real, e o Databricks já soma 70 modelos de IA em 2026.",
  "materias": [
@@ -12,10 +12,10 @@
    "ed": "ia",
    "capa": true,
    "marca": "anthropic",
-   "titulo": "Congresso propõe IA que fala português, mas não conhece o país",
+   "titulo": "Gemini Helium, do Google, é voltado para tarefas complexas; conheça a IA",
    "chapeu": "Claude 5.6 pelo mesmo preço",
-   "linhaFina": "Congresso propõe IA que fala português, mas não conhece o país.",
-   "lead": "Congresso propõe IA que fala português, mas não conhece o país. A matéria completa está na fonte (Consultor Jurídico), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
+   "linhaFina": "Gemini Helium, do Google, é voltado para tarefas complexas; conheça a IA.",
+   "lead": "Gemini Helium, do Google, é voltado para tarefas complexas; conheça a IA. A matéria completa está na fonte (Times Brasil | CNBC), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
    "aplicar": {
     "onde": "Na validação de números de migração e na revisão de relatórios antes de irem para a diretoria.",
     "tempo": "Teste em 20 min",
@@ -37,9 +37,9 @@
     }
    ],
    "status": "GA",
-   "fonte": "Consultor Jurídico",
-   "dataFonte": "26/12",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjBhT3o1dmpkZmsyS2QwU2FrLTBMeFI2ZjgwVThDMTlSZ1kyeTZ2eDdoMWhrYTFiYzd0WjZCSkJ5a0ZoR0dPdGlIQks3aGYzbUgxRUZLUTYyUGdkQjNHSnA4Tzd3UVNUUEhYS0tlZXBLcmxjVzBQMnJYYnRUR2ctYkZOWXYySHhBcmQ1TmtsNGkwZw?oc=5",
+   "fonte": "Times Brasil | CNBC",
+   "dataFonte": "27/12",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUlScTRxbEFrTEdKQm40dmdyT1lRVzZjcmY1VUVWc0lNN0dJMVNXNXhndzlfOWtXLVdya2QzUXM0SzB3SVFZeWh3SDdvUWVGNENCMTBnQ3lEOXFXdXI3blFNZkpZS2E4cTNuejQ0bkNSZ2xjekY2elBYUTdaRnBYd3VoSjc2eGJGV2tDc0tiQTVud0tJWTdzeHpKUG1WREpSdThadkpPalIzUTl6aGxz?oc=5",
    "stats": [
     {
      "v": "94%",
@@ -70,10 +70,10 @@
   {
    "id": "farma-mip-unidades-valor",
    "ed": "farma",
-   "titulo": "Farmácias São João projetam superar faturamento de R$ 10 bi",
+   "titulo": "Medicamento presente em farmácias brasileiras foi retirado do mercado exterior há quase 50 anos",
    "chapeu": "MIP: muita caixa, pouco R$",
-   "linhaFina": "Farmácias São João projetam superar faturamento de R$ 10 bi.",
-   "lead": "Farmácias São João projetam superar faturamento de R$ 10 bi. A matéria completa está na fonte (Panorama Farmacêutico), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
+   "linhaFina": "Medicamento presente em farmácias brasileiras foi retirado do mercado exterior há quase 50 anos.",
+   "lead": "Medicamento presente em farmácias brasileiras foi retirado do mercado exterior há quase 50 anos. A matéria completa está na fonte (Tribuna de Minas), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
    "aplicar": {
     "onde": "No share de MIP e no painel de Consumer Health, separando valor, unidade e o efeito das canetas.",
     "tempo": "Teste em 25 min",
@@ -99,9 +99,9 @@
     }
    ],
    "status": "Anúncio",
-   "fonte": "Panorama Farmacêutico",
-   "dataFonte": "26/12",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSU1ZVE5wODEyWmp0eGh6Y3NwdEMxWk5NeHhVT3ZZX1JrQldOYkJpY2VpR0tZOWFDTXhKM0dNUHRGdjFIZ1otZ2xyRHZzaXhUWnRMcEdadzhMVEVEMUFxcmVhQllkNFJBb1NwN1dqYVBFd2YwQU8wTFRXS3lJZXQ5SnhFaVpaRnJKZ0EzUzR5RHBjcW5zSzZqME44cw?oc=5",
+   "fonte": "Tribuna de Minas",
+   "dataFonte": "27/12",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxON2QtR25UUVNhUnotTXh4eEtxanllMzhLV05aQmZYQmhTMTRpaktiV1NmU1NYYURHWjctMlVRZVpoZDRUbGVyOEMtMmowdkY4RTdmeXJRTHp1Z2VBYmlCbXotSENQaHVaMXA1OGZjQ2JUUHhtU0tnYnRpWTZwTmZSVXhMSlJpc3V6TFNmaGlaVGk2OHA3Z1lWZW5NM1ctU1lmSGR6ZUFndVJTSFNPaUdWZFpObmRFU2tEYmlSYkpta3BNWmRLTV8tSEt0dE5fN2FwaHlUekMteTJzb3JmblFOS0RsRQ?oc=5",
    "stats": [
     {
      "v": "17,9%",
