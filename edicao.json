@@ -1,9 +1,9 @@
 {
- "numero": "043",
+ "numero": "044",
  "teste": false,
- "data": "28/12",
- "dataExtenso": "Segunda-feira, 28 de dezembro de 2026",
- "periodo": "27 e 28/12/2026",
+ "data": "29/12",
+ "dataExtenso": "Terça-feira, 29 de dezembro de 2026",
+ "periodo": "28 e 29/12/2026",
  "leitura": "9 min",
  "resumo": "O Claude 5.6 chega pelo mesmo preço, o MIP vende muita caixa e pouco real, e o Databricks já soma 70 modelos de IA em 2026.",
  "materias": [
@@ -12,10 +12,10 @@
    "ed": "ia",
    "capa": true,
    "marca": "anthropic",
-   "titulo": "Ex-pesquisadores de OpenAI e Anthropic detalham esforços para redução de padrões de segurança",
+   "titulo": "Inteligência artificial em 2026: o capital acelerou, as regras ficaram para 2027",
    "chapeu": "Claude 5.6 pelo mesmo preço",
-   "linhaFina": "Ex-pesquisadores de OpenAI e Anthropic detalham esforços para redução de padrões de segurança.",
-   "lead": "Ex-pesquisadores de OpenAI e Anthropic detalham esforços para redução de padrões de segurança. A matéria completa está na fonte (Valor Econômico), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
+   "linhaFina": "Inteligência artificial em 2026: o capital acelerou, as regras ficaram para 2027.",
+   "lead": "Inteligência artificial em 2026: o capital acelerou, as regras ficaram para 2027. A matéria completa está na fonte (Monitor Mercantil), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
    "aplicar": {
     "onde": "Na validação de números de migração e na revisão de relatórios antes de irem para a diretoria.",
     "tempo": "Teste em 20 min",
@@ -37,9 +37,9 @@
     }
    ],
    "status": "GA",
-   "fonte": "Valor Econômico",
-   "dataFonte": "28/12",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVmtCREJIWTRaU0ZwNXhkT010RUV0RFJrYjdIVmNyY1ZLbTNQMVpjX2hTTE91WkpKUWY4Mzh2RDAxeEU2SFdwU19CMjBVQnZ3eDZkR0pRek15RXo3RWpGVHF6Ni1IR1NUbno4YkJGVGxDY250TU9vWlZjc1BHRmgxVkExOEZxMEdIUHFyM1pXbExjSWtBc3VVSTIyTlBVVUtVY3k2eVJSb1J5ZnZTUm14UHVBeV90Q3VLLVhXdGVpNkVrYzdQNVhwaXdGWmhUTkNrcEpCY1c0OVRlc3c1MDhR0gHuAUFVX3lxTE1VRENBMFdhMjQyTGhJMEpTcEN2VWN6Y1hOMmlhR09ROTNGZVpGWDE0cXd2U0NGVHNRMk9DZG1hS3dubmtJcG5EeS11aGpmWXk5QVd3VEhNRWdxRk1UZnRzeW9ZaHBPOTF5UmlYb0JFYi1kbUw4YXZ2OE8xLS01RnlNdGFOdTBFYXpJaklBTHB4MjdJOTl6T0FrTjh6N3k5TUJsc1QxM2VTSXUtM0J3MUNwaF9LUTJTRFY5dk9wRDNRUUp5MDNZejhvVWlRUDVFQkNaMFNJN3BaOEpiVGNqMHdqRFFPVkNLS1RFWDUyeHc?oc=5",
+   "fonte": "Monitor Mercantil",
+   "dataFonte": "29/12",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPekxGal9oNFdPNlBIVm1VU0N4LW9HcVBkZWlEUXJONU9weG9wTG9xODZvTmdVQ2JTWEVxbXVVaEZFVU1mTHlRRlpnZTgwaHV6V0J5aTJSaEdsYlZRQnI5WFpqWFJ4QXpjT1BBdFlaYWhQTzZEX1VQMnQ3X0dhUjJBU0ktVTBlOW12WDhKTlJ1QkJjUGpERUtuUw?oc=5",
    "stats": [
     {
      "v": "94%",
@@ -70,10 +70,10 @@
   {
    "id": "farma-mip-unidades-valor",
    "ed": "farma",
-   "titulo": "Farmácias: estudo indica que faturamento pode crescer até 10% no varejo",
+   "titulo": "Grupo investe R$ 100 milhões em complexo que junta supermercado, farmácia de 1.500 m² e rodoviária no mesmo endereço",
    "chapeu": "MIP: muita caixa, pouco R$",
-   "linhaFina": "Farmácias: estudo indica que faturamento pode crescer até 10% no varejo.",
-   "lead": "Farmácias: estudo indica que faturamento pode crescer até 10% no varejo. A matéria completa está na fonte (SA+ Ecossistema de Varejo), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
+   "linhaFina": "Grupo investe R$ 100 milhões em complexo que junta supermercado, farmácia de 1.500 m² e rodoviária no mesmo endereço.",
+   "lead": "Grupo investe R$ 100 milhões em complexo que junta supermercado, farmácia de 1.500 m² e rodoviária no mesmo endereço. A matéria completa está na fonte (Diário do Litoral), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
    "aplicar": {
     "onde": "No share de MIP e no painel de Consumer Health, separando valor, unidade e o efeito das canetas.",
     "tempo": "Teste em 25 min",
@@ -99,9 +99,9 @@
     }
    ],
    "status": "Anúncio",
-   "fonte": "SA+ Ecossistema de Varejo",
-   "dataFonte": "28/12",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLSkV0TkVEX3RkMTk3c1dqWEpZTmpzMTliQTg2Z3FxWGNQR2oyd3B6NG1hUlpBVXV1Vmd5aHdlbkRZaWUxc21yVWI2cS1PV1pWWVBkMUNaWnc1ZjhhUEJLMUhYSXJPU200WUViandTZm1EMTlLTFBic3FFNA?oc=5",
+   "fonte": "Diário do Litoral",
+   "dataFonte": "29/12",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPN01nVlVIVGJ0amlQZDVpREZncEJraXJRMU85cWdDMUNZeUhETzN1NmNEdlc3NHY5MXhWZmNPU2JPejdKSnJxY0V0T1djUEV0LTRwSlhWQkdUSElqNmdrTVMxWFZGNFg1bXpnZ1NSVlV6elY4cjZMZldndnJYREs5UDBuSEw4R3lnQkZKa2ktRF8yeFZ4d0RzZjBDajhKdEtxcE5aazBlcDhCVlFwUDd3NlJQWTl6RUw4ai0xWFZKdFBfYjZGNm5WRFZwbUpUWmEzQkVtbzAzbkNSN0NxcC1tdnExX3lFVkgxQWVhbDJORzhfZ09m?oc=5",
    "stats": [
     {
      "v": "17,9%",
