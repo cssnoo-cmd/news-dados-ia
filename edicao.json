@@ -1,9 +1,9 @@
 {
- "numero": "044",
+ "numero": "045",
  "teste": false,
- "data": "29/12",
- "dataExtenso": "Terça-feira, 29 de dezembro de 2026",
- "periodo": "28 e 29/12/2026",
+ "data": "30/12",
+ "dataExtenso": "Quarta-feira, 30 de dezembro de 2026",
+ "periodo": "29 e 30/12/2026",
  "leitura": "9 min",
  "resumo": "O Claude 5.6 chega pelo mesmo preço, o MIP vende muita caixa e pouco real, e o Databricks já soma 70 modelos de IA em 2026.",
  "materias": [
@@ -12,10 +12,10 @@
    "ed": "ia",
    "capa": true,
    "marca": "anthropic",
-   "titulo": "Inteligência artificial em 2026: o capital acelerou, as regras ficaram para 2027",
+   "titulo": "Google aposta em laboratório para criar próximo sucesso de IA",
    "chapeu": "Claude 5.6 pelo mesmo preço",
-   "linhaFina": "Inteligência artificial em 2026: o capital acelerou, as regras ficaram para 2027.",
-   "lead": "Inteligência artificial em 2026: o capital acelerou, as regras ficaram para 2027. A matéria completa está na fonte (Monitor Mercantil), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
+   "linhaFina": "Google aposta em laboratório para criar próximo sucesso de IA.",
+   "lead": "Google aposta em laboratório para criar próximo sucesso de IA. A matéria completa está na fonte (O GLOBO), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
    "aplicar": {
     "onde": "Na validação de números de migração e na revisão de relatórios antes de irem para a diretoria.",
     "tempo": "Teste em 20 min",
@@ -37,9 +37,9 @@
     }
    ],
    "status": "GA",
-   "fonte": "Monitor Mercantil",
-   "dataFonte": "29/12",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPekxGal9oNFdPNlBIVm1VU0N4LW9HcVBkZWlEUXJONU9weG9wTG9xODZvTmdVQ2JTWEVxbXVVaEZFVU1mTHlRRlpnZTgwaHV6V0J5aTJSaEdsYlZRQnI5WFpqWFJ4QXpjT1BBdFlaYWhQTzZEX1VQMnQ3X0dhUjJBU0ktVTBlOW12WDhKTlJ1QkJjUGpERUtuUw?oc=5",
+   "fonte": "O GLOBO",
+   "dataFonte": "30/12",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaEEzUEQyV3FZUWlwYUI5SEpQYTIwa25iMnJnRzlUWUc1dy1MUFA0WGsxVmU1OFVvYmpQLWxTdDNZOE5CTElpU3JiQmxVMWJpdE9mMGdJQ3JwS3F4ZEhjdGtuUW9IRll0STVpNTM2TFZYdmZGcWZLeXBGcXBjd3FpTE5ISEpWMW5mWW4tZUM0bHRDMjVFM2s3VG9nZ3JSMWVPQnpzT25WanZsNHhVcEFvX2F0QUkyMngzUUxuLWxKX3M3M0dvMVpqamFVb9IB2gFBVV95cUxPWGlnOUtFV2JsSEhGUGFnZDNBNHBhQlg0LTJ1Yy1aQ1lFZkxaRnJVcE4xcWFWRmwwWmNFMnc5SGRab0JXeGJMT1JGRS1rQnozMVFmOUlrQ2JpdHFXU0I5SFh2T1NZcDZVekU2eFBzYWJJbXluU3MxNm9vQzFnc1dibTMwMVVXUmQ4czFJS0FBYkJDZV9MdWNhWjhJSzRnY1hpVnRZOENrUzRMd3BHN1VpYzA0aVdJS2xGV1kzdjBmTUNUR2t5ZGc5T1NXaXZVYkJLVXdDTGtBbW9sUQ?oc=5",
    "stats": [
     {
      "v": "94%",
@@ -70,10 +70,10 @@
   {
    "id": "farma-mip-unidades-valor",
    "ed": "farma",
-   "titulo": "Grupo investe R$ 100 milhões em complexo que junta supermercado, farmácia de 1.500 m² e rodoviária no mesmo endereço",
+   "titulo": "Indústria farmacêutica envelheceu, mas ainda não entendeu: 35,2 milhões de brasileiros têm 60 anos ou mais",
    "chapeu": "MIP: muita caixa, pouco R$",
-   "linhaFina": "Grupo investe R$ 100 milhões em complexo que junta supermercado, farmácia de 1.500 m² e rodoviária no mesmo endereço.",
-   "lead": "Grupo investe R$ 100 milhões em complexo que junta supermercado, farmácia de 1.500 m² e rodoviária no mesmo endereço. A matéria completa está na fonte (Diário do Litoral), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
+   "linhaFina": "Indústria farmacêutica envelheceu, mas ainda não entendeu: 35,2 milhões de brasileiros têm 60 anos ou mais.",
+   "lead": "Indústria farmacêutica envelheceu, mas ainda não entendeu: 35,2 milhões de brasileiros têm 60 anos ou mais. A matéria completa está na fonte (jornaltribuna.com.br), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
    "aplicar": {
     "onde": "No share de MIP e no painel de Consumer Health, separando valor, unidade e o efeito das canetas.",
     "tempo": "Teste em 25 min",
@@ -99,9 +99,9 @@
     }
    ],
    "status": "Anúncio",
-   "fonte": "Diário do Litoral",
-   "dataFonte": "29/12",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPN01nVlVIVGJ0amlQZDVpREZncEJraXJRMU85cWdDMUNZeUhETzN1NmNEdlc3NHY5MXhWZmNPU2JPejdKSnJxY0V0T1djUEV0LTRwSlhWQkdUSElqNmdrTVMxWFZGNFg1bXpnZ1NSVlV6elY4cjZMZldndnJYREs5UDBuSEw4R3lnQkZKa2ktRF8yeFZ4d0RzZjBDajhKdEtxcE5aazBlcDhCVlFwUDd3NlJQWTl6RUw4ai0xWFZKdFBfYjZGNm5WRFZwbUpUWmEzQkVtbzAzbkNSN0NxcC1tdnExX3lFVkgxQWVhbDJORzhfZ09m?oc=5",
+   "fonte": "jornaltribuna.com.br",
+   "dataFonte": "30/12",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOEF0STY5MDNfU2d6bU9rQ0l3eU1nYlM1RHMtVkktR1RIYTBUZ2V2YUd2X09aN2pMOEpUd0diN3JGbWdIUlFDaVhLU1JkcXpTVGxBM2lnU0xONGJjX3NZMTlyTnJIcktyMlh5OWVPeUZjc2VEZWtuY0lfMDVuTXlRNFhnUmItLXg4bDllSHJodFh0NzlNaGZldjVnTQ?oc=5",
    "stats": [
     {
      "v": "17,9%",
