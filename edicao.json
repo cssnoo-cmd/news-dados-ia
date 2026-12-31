@@ -1,9 +1,9 @@
 {
- "numero": "045",
+ "numero": "046",
  "teste": false,
- "data": "30/12",
- "dataExtenso": "Quarta-feira, 30 de dezembro de 2026",
- "periodo": "29 e 30/12/2026",
+ "data": "31/12",
+ "dataExtenso": "Quinta-feira, 31 de dezembro de 2026",
+ "periodo": "30 e 31/12/2026",
  "leitura": "9 min",
  "resumo": "O Claude 5.6 chega pelo mesmo preço, o MIP vende muita caixa e pouco real, e o Databricks já soma 70 modelos de IA em 2026.",
  "materias": [
@@ -12,10 +12,10 @@
    "ed": "ia",
    "capa": true,
    "marca": "anthropic",
-   "titulo": "Google aposta em laboratório para criar próximo sucesso de IA",
+   "titulo": "IA chinesa mais barata: o que os líderes precisam saber sobre o novo modelo da Moonshot AI",
    "chapeu": "Claude 5.6 pelo mesmo preço",
-   "linhaFina": "Google aposta em laboratório para criar próximo sucesso de IA.",
-   "lead": "Google aposta em laboratório para criar próximo sucesso de IA. A matéria completa está na fonte (O GLOBO), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
+   "linhaFina": "IA chinesa mais barata: o que os líderes precisam saber sobre o novo modelo da Moonshot AI.",
+   "lead": "IA chinesa mais barata: o que os líderes precisam saber sobre o novo modelo da Moonshot AI. A matéria completa está na fonte (Exame), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
    "aplicar": {
     "onde": "Na validação de números de migração e na revisão de relatórios antes de irem para a diretoria.",
     "tempo": "Teste em 20 min",
@@ -37,9 +37,9 @@
     }
    ],
    "status": "GA",
-   "fonte": "O GLOBO",
-   "dataFonte": "30/12",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaEEzUEQyV3FZUWlwYUI5SEpQYTIwa25iMnJnRzlUWUc1dy1MUFA0WGsxVmU1OFVvYmpQLWxTdDNZOE5CTElpU3JiQmxVMWJpdE9mMGdJQ3JwS3F4ZEhjdGtuUW9IRll0STVpNTM2TFZYdmZGcWZLeXBGcXBjd3FpTE5ISEpWMW5mWW4tZUM0bHRDMjVFM2s3VG9nZ3JSMWVPQnpzT25WanZsNHhVcEFvX2F0QUkyMngzUUxuLWxKX3M3M0dvMVpqamFVb9IB2gFBVV95cUxPWGlnOUtFV2JsSEhGUGFnZDNBNHBhQlg0LTJ1Yy1aQ1lFZkxaRnJVcE4xcWFWRmwwWmNFMnc5SGRab0JXeGJMT1JGRS1rQnozMVFmOUlrQ2JpdHFXU0I5SFh2T1NZcDZVekU2eFBzYWJJbXluU3MxNm9vQzFnc1dibTMwMVVXUmQ4czFJS0FBYkJDZV9MdWNhWjhJSzRnY1hpVnRZOENrUzRMd3BHN1VpYzA0aVdJS2xGV1kzdjBmTUNUR2t5ZGc5T1NXaXZVYkJLVXdDTGtBbW9sUQ?oc=5",
+   "fonte": "Exame",
+   "dataFonte": "31/12",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT3hCR3ZRUXF0N0FsVUM3VTQwelk2ZVBndHh4cG5KNHlfaEs3RGttWExveFUwVVRxbndKd1IxZVlPYnZxcmRVQzJhLWtlMW54UnhyMHRKSVBQYlpXaUw3QjVoRUVMOUhPUDdndm44d2tNczBUaXdLQUNjWG00U0VKeVY3aDN2M0dJMW5DWi1NN1RIdmxnUU9pTW5NbkMteWFUbGVQNmowMVFKZTdnLWhvdG50YUNnSTNmUUJ5MVVqTlhmbzdXV09XY0xZZHY?oc=5",
    "stats": [
     {
      "v": "94%",
@@ -70,10 +70,10 @@
   {
    "id": "farma-mip-unidades-valor",
    "ed": "farma",
-   "titulo": "Indústria farmacêutica envelheceu, mas ainda não entendeu: 35,2 milhões de brasileiros têm 60 anos ou mais",
+   "titulo": "Farmácias Online na China: Conheça os Principais Modelos de Negócio e Serviços Digitais",
    "chapeu": "MIP: muita caixa, pouco R$",
-   "linhaFina": "Indústria farmacêutica envelheceu, mas ainda não entendeu: 35,2 milhões de brasileiros têm 60 anos ou mais.",
-   "lead": "Indústria farmacêutica envelheceu, mas ainda não entendeu: 35,2 milhões de brasileiros têm 60 anos ou mais. A matéria completa está na fonte (jornaltribuna.com.br), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
+   "linhaFina": "Farmácias Online na China: Conheça os Principais Modelos de Negócio e Serviços Digitais.",
+   "lead": "Farmácias Online na China: Conheça os Principais Modelos de Negócio e Serviços Digitais. A matéria completa está na fonte (jornaltribuna.com.br), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
    "aplicar": {
     "onde": "No share de MIP e no painel de Consumer Health, separando valor, unidade e o efeito das canetas.",
     "tempo": "Teste em 25 min",
@@ -100,8 +100,8 @@
    ],
    "status": "Anúncio",
    "fonte": "jornaltribuna.com.br",
-   "dataFonte": "30/12",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOEF0STY5MDNfU2d6bU9rQ0l3eU1nYlM1RHMtVkktR1RIYTBUZ2V2YUd2X09aN2pMOEpUd0diN3JGbWdIUlFDaVhLU1JkcXpTVGxBM2lnU0xONGJjX3NZMTlyTnJIcktyMlh5OWVPeUZjc2VEZWtuY0lfMDVuTXlRNFhnUmItLXg4bDllSHJodFh0NzlNaGZldjVnTQ?oc=5",
+   "dataFonte": "31/12",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUTRWMi1TVWhldWxIcGpxalpvbjVWSHlzUnFyNTdFQ0V5LXF4NWR2YkVOTllvSF9VMXhfaG9rNGlGMDg1WkItZVl3OFJMcDh0YTk4aHNERy0yb3VsV19Rd0x0S2FVUTA1elRxbkNXRmdqUmFrQi1hZnBZUHZxMlphbG9nVy1KRVo1OFUxV3BPYS04Mm1BRHhQTVE2YlVkcHNGMU5aTjkyclBSeklHYk9CSWd6allYSVR5cUtGSERKMEZwOW4ybWc?oc=5",
    "stats": [
     {
      "v": "17,9%",
@@ -126,10 +126,10 @@
   {
    "id": "dbx-70-modelos-2026",
    "ed": "dbx",
-   "titulo": "Hospital Regional do Litoral Norte será o primeiro a receber projeto premiado em hackathon da Databricks",
+   "titulo": "Planeje com confiança a sua migração para o Databricks Lakehouse com o Genie Migrate Assessment, agora disponível de forma geral",
    "chapeu": "70 modelos novos no Databricks",
-   "linhaFina": "Hospital Regional do Litoral Norte será o primeiro a receber projeto premiado em hackathon da Databricks.",
-   "lead": "Hospital Regional do Litoral Norte será o primeiro a receber projeto premiado em hackathon da Databricks. A matéria completa está na fonte (Tamoios News), com os detalhes do anúncio e o que muda na prática. Vale olhar o impacto nas suas consultas, pipelines e apps de dados no Databricks.",
+   "linhaFina": "Planeje com confiança a sua migração para o Databricks Lakehouse com o Genie Migrate Assessment, agora disponível de forma geral.",
+   "lead": "Planeje com confiança a sua migração para o Databricks Lakehouse com o Genie Migrate Assessment, agora disponível de forma geral. A matéria completa está na fonte (Databricks), com os detalhes do anúncio e o que muda na prática. Vale olhar o impacto nas suas consultas, pipelines e apps de dados no Databricks.",
    "aplicar": {
     "onde": "Nas consultas com `ai_query` e nos apps que classificam ou resumem texto com IA.",
     "tempo": "Teste em 30 min",
@@ -155,9 +155,9 @@
     }
    ],
    "status": "Anúncio",
-   "fonte": "Tamoios News",
-   "dataFonte": "26/12",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzJoWTJLU2UybDJpUFY5a1VyTDhnWmRZb1JpRkh6bHhQNHctRjRibm1tajZsMVlvckFSY2l4YzZXenB5LUM3NTl5OTM2akF1SGhsODVEU0ZLMFBaUzBJSXluQ3Z0ZDZwNnkxcHR4OGY2RkdOUGhiUXl0cFFIaUJKSXJNSHhDN1NIUXFfRTdZVW5pcTVwMkh5ZDJwdS1VT2VhZjVUVFRWeWVYc3JiX0hoRGJIcGZ4V1JrQzRjSV8tTzMzYVlwZEh2aU1FX2M?oc=5",
+   "fonte": "Databricks",
+   "dataFonte": "31/12",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWZCQ3ZZdHNVN05PUUdBSk1UZHE1dDA1RzI0ck5mTzh1TUlRUmllTzJsOXRBcmw2aUZTY2xaTUZPQmtVZ3BsUGtPVEtZbHRpY1RPR0JxcjhkS2tmRGtHWUUzRi15LV84WmQtZlR1bFNuVnBwaFdJeWhyUjUtU3d0TUJpVTVSdnp1Q2JBWjNaSEx0RDRtanMtWExOdjk5ZS1xTElvX3BFcy05SWFLOVdQaExEdmNCeWR4QVN4UDQtLXBCOVNf?oc=5",
    "stats": [
     {
      "v": "70",
