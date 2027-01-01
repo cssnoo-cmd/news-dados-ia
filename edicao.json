@@ -1,9 +1,9 @@
 {
- "numero": "046",
+ "numero": "047",
  "teste": false,
- "data": "31/12",
- "dataExtenso": "Quinta-feira, 31 de dezembro de 2026",
- "periodo": "30 e 31/12/2026",
+ "data": "01/01",
+ "dataExtenso": "Sexta-feira, 1 de janeiro de 2027",
+ "periodo": "31 e 1/01/2027",
  "leitura": "9 min",
  "resumo": "O Claude 5.6 chega pelo mesmo preço, o MIP vende muita caixa e pouco real, e o Databricks já soma 70 modelos de IA em 2026.",
  "materias": [
@@ -12,10 +12,10 @@
    "ed": "ia",
    "capa": true,
    "marca": "anthropic",
-   "titulo": "IA chinesa mais barata: o que os líderes precisam saber sobre o novo modelo da Moonshot AI",
+   "titulo": "Alibaba lança IA que promete editar imagens centenas de vezes sem estragar detalhes",
    "chapeu": "Claude 5.6 pelo mesmo preço",
-   "linhaFina": "IA chinesa mais barata: o que os líderes precisam saber sobre o novo modelo da Moonshot AI.",
-   "lead": "IA chinesa mais barata: o que os líderes precisam saber sobre o novo modelo da Moonshot AI. A matéria completa está na fonte (Exame), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
+   "linhaFina": "Alibaba lança IA que promete editar imagens centenas de vezes sem estragar detalhes.",
+   "lead": "Alibaba lança IA que promete editar imagens centenas de vezes sem estragar detalhes. A matéria completa está na fonte (Estadão), com os detalhes do anúncio e o que muda na prática. Para quem trabalha com BI na indústria farmacêutica, vale acompanhar o que muda em modelos, agentes e custo de uso.",
    "aplicar": {
     "onde": "Na validação de números de migração e na revisão de relatórios antes de irem para a diretoria.",
     "tempo": "Teste em 20 min",
@@ -37,9 +37,9 @@
     }
    ],
    "status": "GA",
-   "fonte": "Exame",
-   "dataFonte": "31/12",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT3hCR3ZRUXF0N0FsVUM3VTQwelk2ZVBndHh4cG5KNHlfaEs3RGttWExveFUwVVRxbndKd1IxZVlPYnZxcmRVQzJhLWtlMW54UnhyMHRKSVBQYlpXaUw3QjVoRUVMOUhPUDdndm44d2tNczBUaXdLQUNjWG00U0VKeVY3aDN2M0dJMW5DWi1NN1RIdmxnUU9pTW5NbkMteWFUbGVQNmowMVFKZTdnLWhvdG50YUNnSTNmUUJ5MVVqTlhmbzdXV09XY0xZZHY?oc=5",
+   "fonte": "Estadão",
+   "dataFonte": "01/01",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOelhXc3h0ZFIybTIxcDk4c0oza0ZQX1BnZ0dYTVVDaXRaRU9uUEs3a21MQkc4VjlqMWFqcVRsM2tiZmRiRzVwR2xxQ1RYOGtfWndPQlctX1BzUkxMSGFndWpNMlJ0YnRHRzExQzVZaDlhWXhfVVh3Nk5ITVVHMDh3U3h2cU1xcVpJYzhwNkp4TW9INnFIbzdGWGtIWkF6dUVXLVY3NGpZNlk3MDUxS3c3RVlIelhyUmwxUVpWelh4NFkxckJxaHJpWlV3X2pKMFpGelktNkdmLVlGYk9p0gHiAUFVX3lxTFB3Y3FheTJMNXJyTlE2VV9kYlhNUzlYRXpRZFFGOHRIeXdBbEp3WnlEMkduR0VMOVdud1d0WTJCX2s1TWZRWlRlSmpLU0hVMDA1WWZtLVh5b3R5dXFsVEhqNTMzcE11UjRIMjRGbEN6RmdDV2k4QlZFMURUbjA5aG1GdE9LNlBJMGNKZ3pBMVNiaFpGdTFmaDUwZUpDX04zTFdyeVZTQ0gtSzJ1MWpfdW52Mi1tWTFpUXROMjVMVllYN1l0WW4xanE2Yzc1em13elpJWFJyZmFtX3lFZVFPY1ZhX1E?oc=5",
    "stats": [
     {
      "v": "94%",
@@ -70,10 +70,10 @@
   {
    "id": "farma-mip-unidades-valor",
    "ed": "farma",
-   "titulo": "Farmácias Online na China: Conheça os Principais Modelos de Negócio e Serviços Digitais",
+   "titulo": "Anvisa cria área para caçar venda irregular na internet e deixa farmácias de manipulação à espera do insumo da tirzepatida",
    "chapeu": "MIP: muita caixa, pouco R$",
-   "linhaFina": "Farmácias Online na China: Conheça os Principais Modelos de Negócio e Serviços Digitais.",
-   "lead": "Farmácias Online na China: Conheça os Principais Modelos de Negócio e Serviços Digitais. A matéria completa está na fonte (jornaltribuna.com.br), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
+   "linhaFina": "Anvisa cria área para caçar venda irregular na internet e deixa farmácias de manipulação à espera do insumo da tirzepatida.",
+   "lead": "Anvisa cria área para caçar venda irregular na internet e deixa farmácias de manipulação à espera do insumo da tirzepatida. A matéria completa está na fonte (ICTQ – Instituto de Ciência, Tecnologia e Qualidade), com os detalhes do anúncio e o que muda na prática. O movimento mexe com sell out, share e leitura de mercado de quem acompanha o varejo farmacêutico.",
    "aplicar": {
     "onde": "No share de MIP e no painel de Consumer Health, separando valor, unidade e o efeito das canetas.",
     "tempo": "Teste em 25 min",
@@ -99,9 +99,9 @@
     }
    ],
    "status": "Anúncio",
-   "fonte": "jornaltribuna.com.br",
-   "dataFonte": "31/12",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUTRWMi1TVWhldWxIcGpxalpvbjVWSHlzUnFyNTdFQ0V5LXF4NWR2YkVOTllvSF9VMXhfaG9rNGlGMDg1WkItZVl3OFJMcDh0YTk4aHNERy0yb3VsV19Rd0x0S2FVUTA1elRxbkNXRmdqUmFrQi1hZnBZUHZxMlphbG9nVy1KRVo1OFUxV3BPYS04Mm1BRHhQTVE2YlVkcHNGMU5aTjkyclBSeklHYk9CSWd6allYSVR5cUtGSERKMEZwOW4ybWc?oc=5",
+   "fonte": "ICTQ – Instituto de Ciência, Tecnologia e Qualidade",
+   "dataFonte": "01/01",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbVQ0MXBjMjhiRm84aG9sblo5Y1Vta3pzTV9VZENicFpmZ2xsT3dkVHRqSlVoTWRLYm1rRjZSdWt2anVVd1IzTTVSbmV3YXFnT2hfZmFvSmpQZXdSTVhjZmQyWFFqTFV1TlNVNDRpT29BeFFEbmlhXy1wOXZTM3BKcV8xd3JlZjFZQWdhRzJOUGVhelRfMTRKek8zSXFSUHJJQ2lvTGFSQThFT3ViM3JlTE5vRC0xbzYxVHZSVXJDWHZJUEw1UVM4eHM2ODZTWHR0X2tGektoNG9zT0RNbmVuaW9OVnpRU1BIUHhzdmRDTTcxVHRwU21v?oc=5",
    "stats": [
     {
      "v": "17,9%",
